@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monsters — Протеїнові батончики</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="brand-logo" data-nav="landing" aria-label="На головну Monsters">
+        <img src="assets/images/logo.png" alt="Monsters Logo">
+      </button>
+
+      <nav class="main-nav" aria-label="Головна навігація">
+        <button type="button" class="nav-link" data-nav="landing" data-scroll="about-us">Про нас</button>
+        <div class="nav-dropdown">
+          <button type="button" class="dropdown-trigger" id="catalog-trigger" aria-haspopup="true">
+            Каталог
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dropdown-menu" id="catalog-dropdown">
+            <button type="button" class="dropdown-item" data-nav="small-bars">Маленькі батончики (40 г)</button>
+            <button type="button" class="dropdown-item" data-nav="big-bars">Великі батончики (80 г)</button>
+          </div>
+        </div>
+        <button type="button" class="nav-link" data-nav="landing" data-scroll="site-footer">Контакти</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-drawer="basket-drawer" aria-label="Відкрити кошик">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-badge" id="cart-badge">2</span>
+        </button>
+        <button type="button" class="icon-btn" data-nav="profile" aria-label="Профіль">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIEW 1: LANDING -->
+  <main id="view-landing" class="view active">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="h1-hero">Розблокуйте свою суперсилу з Monsters</h1>
+          <p class="hero-subtitle">Від потужного заряду високоякісного протеїну до неповторного смаку, що забезпечується силою енергії для ваших щоденних досягнень.</p>
+          <button type="button" class="btn-primary" data-nav="landing" data-scroll="about-us">Відкрийте для себе Monsters</button>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-hand" src="assets/images/hand.png" alt="Протеїнові батончики Monsters">
+        </div>
+      </div>
+    </section>
+
+    <section class="partners-section">
+      <div class="container partners-inner">
+        <h2 class="partners-title">Шукайте нас в таких магазинах:</h2>
+        <div class="partners-logos">
+          <img src="assets/images/partner-simi.png" alt="Сімі">
+          <img src="assets/images/partner-blyzenko.png" alt="Близенько">
+          <img src="assets/images/partner-atb.png" alt="АТБ">
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-section">
+      <div class="container">
+        <h2 class="h2-section text-center">Оберіть свій формат</h2>
+        <div class="categories-grid">
+          <article class="category-card">
+            <h3>Малі батончики (40 г)</h3>
+            <p>Компактні батончики, що піднімуть тобі настрій без зайвих калорій.</p>
+            <button type="button" class="btn-primary" data-nav="small-bars">Купити міні-перекус</button>
+            <div class="category-bars">
+              <img src="assets/images/bar-caramel.png" alt="Солона карамель">
+              <img src="assets/images/bar-coffee.png" alt="Кава">
+            </div>
+          </article>
+          <article class="category-card">
+            <h3>Великі батончики (80 г)</h3>
+            <p>Максимум протеїну та насиченості для твоїх спортивних досягнень.</p>
+            <button type="button" class="btn-primary" data-nav="big-bars">Купити максі-протеїн</button>
+            <div class="category-bars">
+              <img src="assets/images/bar-chocolate.png" alt="Шоколад">
+              <img src="assets/images/bar-apricot.png" alt="Курага">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="advantages-section">
+      <div class="container">
+        <h2 class="h2-section text-center">Переваги батончиків Monsters:</h2>
+        <div class="advantages-grid">
+          <div class="adv-card">
+            <div class="adv-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Мінімум доданого цукру</h3>
+            <p>Зменшена кількість доданого цукру дозволяє насолоджуватися улюбленими смаками без шкоди для здоров'я.</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>Приємний смак</h3>
+            <p>Насичена карамель та кава без відчуття штучного протеїну.</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 12h12"/><path d="M4 9v6"/><path d="M20 9v6"/><path d="M2 10v4"/><path d="M22 10v4"/></svg>
+            </div>
+            <h3>Високий вміст протеїну</h3>
+            <p>Потужна порція білка для якісного відновлення м'язів після тренування.</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <h3>Якісні інгредієнти</h3>
+            <p>Ретельно підібраний склад для тих, хто обирає найкраще для свого раціону.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback-section">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="h2-section">Відгуки наших покупців</h2>
+          <div class="carousel-controls">
+            <button type="button" class="arrow-btn" id="fb-prev" aria-label="Попередні відгуки">←</button>
+            <button type="button" class="arrow-btn" id="fb-next" aria-label="Наступні відгуки">→</button>
+          </div>
+        </div>
+        <div class="feedback-track" id="feedback-track">
+          <article class="feedback-card">
+            <div>
+              <h3 class="feedback-author">Аліса</h3>
+              <p class="feedback-quote">«Смачні. Солодкі. Висока кількість білку при відносно нормальній кількості жирів та вуглів. Їсти значно легше ніж інші протеїнові батончики з такою ж кількістю білку»</p>
+            </div>
+            <div class="feedback-product">
+              <img src="assets/images/bar-chocolate.png" alt="Шоколад">
+              <span class="feedback-product-name">Батончик зі смаком шоколаду (80г)</span>
+              <button type="button" class="btn-secondary" data-add-cart="chocolate-80">Купити</button>
+            </div>
+          </article>
+          <article class="feedback-card">
+            <div>
+              <h3 class="feedback-author">Олександр</h3>
+              <p class="feedback-quote">«Дуже гарний смак. Сам батончик топ по своєму рівню та кількості білка. Дуже непоганий перекус між основними прийомами їжі»</p>
+            </div>
+            <div class="feedback-product">
+              <img src="assets/images/bar-coffee.png" alt="Кава">
+              <span class="feedback-product-name">Батончик зі смаком кави (40г)</span>
+              <button type="button" class="btn-secondary" data-add-cart="coffee-40">Купити</button>
+            </div>
+          </article>
+          <article class="feedback-card">
+            <div>
+              <h3 class="feedback-author">Олексій</h3>
+              <p class="feedback-quote">«Смачні та поживні батончики. Уже двічі брав по цілій упаковці. Іноді такий батончик замінює мені сніданок, іноді обід. Зручно та поживно!»</p>
+            </div>
+            <div class="feedback-product">
+              <img src="assets/images/bar-caramel.png" alt="Карамель">
+              <span class="feedback-product-name">Солона карамель (40г)</span>
+              <button type="button" class="btn-secondary" data-add-cart="caramel-40">Купити</button>
+            </div>
+          </article>
+          <article class="feedback-card">
+            <div>
+              <h3 class="feedback-author">Катерина</h3>
+              <p class="feedback-quote">«Купую батончики Monsters давно. Кожен смак по-своєму смачний. Кава — це класика. Добре, що в складі саме ізолят та концентрат білку.»</p>
+            </div>
+            <div class="feedback-product">
+              <img src="assets/images/bar-coffee.png" alt="Кава">
+              <span class="feedback-product-name">Батончик зі смаком кави (40г)</span>
+              <button type="button" class="btn-secondary" data-add-cart="coffee-40">Купити</button>
+            </div>
+          </article>
+          <article class="feedback-card">
+            <div>
+              <h3 class="feedback-author">Сергій</h3>
+              <p class="feedback-quote">«Батончики розходяться швидко, особливо коли вдома є нахлібники. Зараз беру 50 штук найрізноманітніших і так-сяк вистачає, сім'я з 4 осіб»</p>
+            </div>
+            <div class="feedback-product">
+              <img src="assets/images/bar-apricot.png" alt="Курага">
+              <span class="feedback-product-name">Батончик зі смаком кураги (80г)</span>
+              <button type="button" class="btn-secondary" data-add-cart="apricot-80">Купити</button>
+            </div>
+          </article>
+          <article class="feedback-card">
+            <div>
+              <h3 class="feedback-author">Лоліта</h3>
+              <p class="feedback-quote">«Смачний та поживний батончик. Містить концентрат сироваткового білка, що є плюсом. Смак ніжний, є легкий присмак та аромат кави.»</p>
+            </div>
+            <div class="feedback-product">
+              <img src="assets/images/bar-coffee.png" alt="Кава">
+              <span class="feedback-product-name">Батончик зі смаком кави (40г)</span>
+              <button type="button" class="btn-secondary" data-add-cart="coffee-40">Купити</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="exhortation-section">
+      <div class="container">
+        <div class="exhortation-visual">
+          <img class="athlete" src="assets/images/athlete-photo.png" alt="Заряд енергії Monsters">
+        </div>
+        <button type="button" class="btn-primary" data-nav="small-bars">Купити свій заряд енергії просто зараз</button>
+      </div>
+    </section>
+
+    <section class="about-section" id="about-us">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2 class="h2-section">Хто ми?</h2>
+          <p>Monsters — це більше, ніж просто протеїновий перекус. Це твій заряд енергії без компромісів на шляху до цілей.</p>
+          <p>Ми створюємо батончики для тих, хто живе в ритмі міста, тренується на максимум і не готовий відмовлятися від смачного заради корисного. Наші рецепти поєднують потужну порцію білка для відновлення та насичені десертні нотки (від глибокого шоколаду до солоної карамелі та кави).</p>
+          <p>Жодної нудьги — лише якісне паливо для твоїх м'язів і твого драйву. Зручно брати з собою, смачно їсти в будь-який момент. <strong>Fuel your monster.</strong></p>
+          <button type="button" class="btn-primary" data-open-drawer="learn-more-drawer">Дізнатися більше</button>
+        </div>
+        <div class="about-photo">
+          <img src="assets/images/about-photo.png" alt="Батончик Monsters у шоколаді">
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-photo">
+          <img src="assets/images/qa-photo.png" alt="Протеїновий перекус Monsters">
+        </div>
+        <div>
+          <h2 class="h2-section">Найчастіші питання</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Чи містять батончики цукор?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="faq-answer">Кількість доданого цукру зведена до мінімуму — смак розкривається завдяки якісному какао, карамелі та натуральним підсолоджувачам без різких стрибків калорій.</div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Коли краще їсти батончик — до чи після тренування?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="faq-answer">За 30–45 хвилин до тренування батончик дає заряд енергії, а одразу після — допомагає швидко закрити білкове вікно та відновити м'язи.</div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Скільки міститься білка в одному батончику?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="faq-answer">Малі батончики (40 г) містять близько 12–14 г високоякісного сироваткового білка, а великі батончики (80 г) — до 25–28 г протеїну.</div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Чи можна замінити батончиком повноцінний прийом їжі?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="faq-answer">Великий батончик (80 г) чудово підходить як швидкий замінник сніданку чи перекусу в дорозі, але в щоденному раціоні важливо поєднувати його зі звичайними стравами.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pattern-section">
+      <div class="container">
+        <h2 class="h2-section text-center">Будьте в курсі новинок</h2>
+        <div class="mailing-box">
+          <p style="margin:0;font-size:1.05rem;">Підпишіться, щоб першими дізнаватися про нові смаки та спеціальні пропозиції Monsters.</p>
+          <form class="mailing-form" id="mailing-form">
+            <input type="email" id="mailing-email" class="form-input" placeholder="Залишити свій email" required>
+            <button type="submit" class="btn-primary">Надіслати</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW 2: SMALL BARS -->
+  <section id="view-small-bars" class="view catalog-view small">
+    <div class="container">
+      <div class="catalog-tabs">
+        <button type="button" class="btn-primary is-active" data-nav="small-bars">Маленькі батончики (40 г)</button>
+        <button type="button" class="btn-primary" data-nav="big-bars">Великі батончики (80 г)</button>
+      </div>
+      <div class="products-grid">
+        <article class="product-card">
+          <img src="assets/images/bar-coffee.png" alt="Батончик протеїновий зі смаком кави (40г)">
+          <h3>Батончик протеїновий зі смаком кави (40г)</h3>
+          <div class="product-card-footer">
+            <span class="product-price">19,90 грн</span>
+            <button type="button" class="btn-secondary" data-add-cart="coffee-40">Купити</button>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="assets/images/bar-caramel.png" alt="Батончик протеїновий зі смаком солоної карамелі (40г)">
+          <h3>Батончик протеїновий зі смаком солоної карамелі (40г)</h3>
+          <div class="product-card-footer">
+            <span class="product-price">19,90 грн</span>
+            <button type="button" class="btn-secondary" data-add-cart="caramel-40">Купити</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: BIG BARS -->
+  <section id="view-big-bars" class="view catalog-view big">
+    <div class="container">
+      <div class="catalog-tabs">
+        <button type="button" class="btn-primary" data-nav="small-bars">Маленькі батончики (40 г)</button>
+        <button type="button" class="btn-primary is-active" data-nav="big-bars">Великі батончики (80 г)</button>
+      </div>
+      <div class="products-grid">
+        <article class="product-card">
+          <img src="assets/images/bar-chocolate.png" alt="Батончик протеїновий зі смаком шоколаду (80г)">
+          <h3>Батончик протеїновий зі смаком шоколаду (80г)</h3>
+          <div class="product-card-footer">
+            <span class="product-price">64,53 грн</span>
+            <button type="button" class="btn-secondary" data-add-cart="chocolate-80">Купити</button>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="assets/images/bar-apricot.png" alt="Батончик протеїновий зі смаком кураги (80г)">
+          <h3>Батончик протеїновий зі смаком кураги (80г)</h3>
+          <div class="product-card-footer">
+            <span class="product-price">64,53 грн</span>
+            <button type="button" class="btn-secondary" data-add-cart="apricot-80">Купити</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: PROFILE -->
+  <section id="view-profile" class="view pattern-section">
+    <div class="container">
+      <div class="profile-card">
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab active" data-auth-mode="login">Вхід</button>
+          <button type="button" class="auth-tab" data-auth-mode="register">Створити профіль</button>
+        </div>
+        <form class="stack-form" id="auth-form">
+          <div id="auth-name-wrap" style="display:none;">
+            <input type="text" class="form-input" placeholder="Ім'я та прізвище">
+          </div>
+          <input type="email" id="auth-email" class="form-input" placeholder="Електронна пошта" required>
+          <input type="password" class="form-input" placeholder="Пароль" required>
+          <button type="submit" id="auth-submit-btn" class="btn-primary btn-full">Увійти</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 5: PURCHASE FLOW -->
+  <section id="view-purchase-flow" class="view checkout-view">
+    <div class="container">
+      <h2 class="h2-section">Оформлення замовлення</h2>
+      <form class="checkout-grid" id="checkout-form">
+        <div>
+          <h3 class="checkout-section-title">Контактна інформація</h3>
+          <input type="email" class="form-input" placeholder="Електронна пошта" required style="margin-bottom:10px;">
+          <label style="display:flex;gap:8px;align-items:center;font-size:0.9rem;">
+            <input type="checkbox" checked> Згода отримувати інформацію про нараховані бали та спеціальні пропозиції
+          </label>
+
+          <h3 class="checkout-section-title">Доставка</h3>
+          <div class="stack-form">
+            <input type="text" class="form-input" value="Україна" placeholder="Країна" required>
+            <div class="input-row-2">
+              <input type="text" class="form-input" placeholder="Ім’я" required>
+              <input type="text" class="form-input" placeholder="Прізвище" required>
+            </div>
+            <div class="input-row-2">
+              <input type="text" class="form-input" placeholder="Місто" required>
+              <input type="text" class="form-input" placeholder="Індекс" required>
+            </div>
+            <input type="text" class="form-input" placeholder="№ відділення / поштомату Нової Пошти" required>
+            <input type="tel" class="form-input" placeholder="Номер телефону" required>
+          </div>
+
+          <h3 class="checkout-section-title">Спосіб доставки</h3>
+          <input type="text" class="form-input" value="Нова Пошта" readonly>
+
+          <h3 class="checkout-section-title">Оплата</h3>
+          <p style="margin:0 0 10px;opacity:0.8;font-size:0.9rem;">Усі транзакції захищені та зашифровані</p>
+          <label class="radio-card">
+            <input type="radio" name="payment" value="hutko" checked>
+            <div>
+              <strong>Оплата картами Visa/Mastercard через hutko</strong>
+              <small>Натисни «Оформити замовлення» і сплачуй онлайн на захищеній сторінці.</small>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="payment" value="cod">
+            <div>
+              <strong>Оплата при отриманні (накладений платіж)</strong>
+            </div>
+          </label>
+
+          <h3 class="checkout-section-title">Дані одержувача</h3>
+          <label class="radio-card">
+            <input type="radio" name="recipient" value="self" checked>
+            <div><strong>Я одержувач</strong></div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="recipient" value="other">
+            <div><strong>Одержувачем буде інша людина</strong></div>
+          </label>
+
+          <button type="submit" class="btn-primary btn-full" style="margin-top:20px;">Оформити замовлення</button>
+        </div>
+
+        <aside class="checkout-summary">
+          <h3 style="margin-top:0;font-size:1.35rem;">Ваше замовлення</h3>
+          <div id="checkout-items"></div>
+          <div class="summary-row"><span>Сума</span><span id="checkout-subtotal">0,00 грн</span></div>
+          <div class="summary-row"><span>Доставка</span><span id="checkout-delivery">70,00 грн</span></div>
+          <div class="summary-row summary-total"><span>Разом</span><span id="checkout-total">0,00 грн</span></div>
+        </aside>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="assets/images/logo.png" alt="Monsters" style="height:48px;margin-bottom:14px;">
+          <p style="margin:0 0 10px;color:rgba(255,255,255,0.78);font-size:0.94rem;">Протеїнові батончики для тих, хто живе в активному ритмі, тренується на максимум і обирає смачне та корисне паливо для м'язів.</p>
+          <strong style="color:var(--accent-yellow);">Fuel your monster</strong>
+        </div>
+        <div class="footer-col">
+          <h4>Асортимент</h4>
+          <ul>
+            <li><button type="button" class="footer-link" data-nav="small-bars">Малі батончики (40 г)</button></li>
+            <li><button type="button" class="footer-link" data-nav="big-bars">Великі батончики (80 г)</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Навігація</h4>
+          <ul>
+            <li><button type="button" class="footer-link" data-nav="landing" data-scroll="about-us">Про нас</button></li>
+            <li><button type="button" class="footer-link" data-nav="small-bars">Каталог</button></li>
+            <li><button type="button" class="footer-link" data-nav="landing" data-scroll="faq">Найчастіші питання</button></li>
+            <li><button type="button" class="footer-link" data-nav="purchase-flow">Доставка та оплата</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакти та соцмережі</h4>
+          <p style="margin:0 0 6px;font-size:0.92rem;">Телефон: +38 (073) 417 02 57</p>
+          <p style="margin:0 0 12px;font-size:0.92rem;">Email: support@monsters-bar.ua</p>
+          <div class="social-row">
+            <a href="#site-footer" aria-label="YouTube"><img src="assets/images/icon-youtube.png" alt="YouTube"></a>
+            <a href="#site-footer" aria-label="Instagram"><img src="assets/images/icon-instagram.png" alt="Instagram"></a>
+            <a href="#site-footer" aria-label="Telegram"><img src="assets/images/icon-telegram.png" alt="Telegram"></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Monsters Protein Bar. Усі права захищені.</span>
+        <span>Design: Гончаренко Євгенія (33гд, ЛНАМ)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DRAWER 1: SHOPPING BASKET -->
+  <div class="drawer-backdrop" id="basket-drawer">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h2>Кошик</h2>
+        <button type="button" class="close-btn" data-close-drawer aria-label="Закрити кошик">✕</button>
+      </div>
+      <div class="drawer-body" id="basket-items"></div>
+      <div class="drawer-footer">
+        <div style="display:flex;justify-content:space-between;font-size:1.35rem;font-weight:800;margin-bottom:16px;">
+          <span>Всього:</span>
+          <span id="basket-total">0,00 грн</span>
+        </div>
+        <button type="button" class="btn-primary btn-full" data-nav="purchase-flow">Оформити замовлення</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- DRAWER 2: LEARN MORE -->
+  <div class="drawer-backdrop" id="learn-more-drawer">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h2>Більше про нас</h2>
+        <button type="button" class="close-btn" data-close-drawer aria-label="Закрити">✕</button>
+      </div>
+      <div class="drawer-body">
+        <h3>Історія бренду</h3>
+        <p>Monsters виник як відповідь на нудні та сухі білкові перекуси. Ми створили батончики для тих, хто живе у шаленому ритмі міста, викладається на тренуваннях і шукає максимум користі без втрати смаку.</p>
+        <h3>Філософія енергії</h3>
+        <p>Ми віримо, що правильне паливо для тіла не має нагадувати компроміс. Кожен батончик — це збалансоване поєднання високого вмісту протеїну, складних вуглеводів і насичених десертних смаків.</p>
+      </div>
+      <div class="drawer-footer">
+        <button type="button" class="btn-primary btn-full" data-nav="small-bars">Відкрити для себе Monsters</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ORDER CONFIRMATION MODAL -->
+  <div class="modal-backdrop" id="order-modal">
+    <div class="modal-card">
+      <h2 style="font-family:var(--font-display);margin-top:0;">Замовлення оформлено!</h2>
+      <p>Дякуємо за покупку! Номер вашого замовлення: <strong id="order-number"></strong>.</p>
+      <button type="button" class="btn-primary" id="close-order-modal">Повернутися на головну</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
